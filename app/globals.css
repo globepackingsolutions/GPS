@@ -8,7 +8,7 @@
 
 .btn,.product-card,.review-card,.search-box,.sort-box,.mobile-category,.inquiry textarea,.product-modal{border-radius:12px}.product-image-button{border-radius:8px}.btn{border-radius:99px}
 
-.topbar){color:#06170e}
+.topbar{color:#06170e}
 .collection{--ink:#10291f;--cream:#f5f9f5;--green:#1f7a4d;color:var(--ink)}
 .progress{position:fixed;top:0;left:0;right:0;height:3px;background:#4cc485;transform-origin:left;z-index:60}
 .fabs{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:8px}.fabs button{display:flex;align-items:center;gap:8px;height:44px;padding:0 13px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:0 6px 20px #0003}.fabs .fab-quote{background:#14532d;color:#fff;font-weight:700}
