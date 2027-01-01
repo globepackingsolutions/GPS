@@ -6,13 +6,18 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "seed:catalogue": "node --env-file=.env scripts/seed-catalogue.js",
+    "index:images": "node --env-file=.env scripts/index-product-images.js"
   },
   "dependencies": {
+    "@google/genai": "^3.12.0",
     "lucide-react": "^1.16.0",
+    "mongoose": "^9.14.2",
     "next": "16.4.6",
     "react": "^19",
-    "react-dom": "^19"
+    "react-dom": "^19",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
